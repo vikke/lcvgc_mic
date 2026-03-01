@@ -1,0 +1,12 @@
+[package]
+name = "lcvgc-mic"
+version = "0.1.0"
+edition = "2021"
+description = "Microphone input to lcvgc DSL note text converter"
+license = "BSD-3-Clause"
+authors = ["MATSUNAGA Ichiro"]
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+cpal = "0.15"
+crossbeam-channel = "0.5"
