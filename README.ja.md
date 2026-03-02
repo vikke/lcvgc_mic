@@ -76,6 +76,14 @@ DSLノート形式: `<ノート名>:<オクターブ>:<デュレーション>`
 - Mixolydian (ミクソリディアン)
 - Pentatonic (ペンタトニック)
 
+## 関連プロジェクト
+
+lcvgc_mic は以下のプロジェクトと連携して動作します:
+
+- [lcvgc](https://github.com/vikke/lcvgc) — ライブコーディングエンジン本体。lcvgc_mic が生成する DSL テキストを評価・再生するバックエンド
+- [lcvgc.nvim](https://github.com/vikke/lcvgc.nvim) — Neovim プラグイン。エディタ上からlcvgcエンジンへの接続・評価・再生を行うフロントエンド
+- [tree-sitter-cvg](https://github.com/vikke/tree-sitter-cvg) — lcvgc DSL（.cvgファイル）用の Tree-sitter 文法
+
 ## ライセンス
 
 BSD 3-Clause License. 詳細は [LICENSE](LICENSE) を参照。
